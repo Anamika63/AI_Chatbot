@@ -11,6 +11,7 @@ from nltk.stem import PorterStemmer
 
 # Download NLTK resources
 nltk.download("punkt")
+nltk.download("punkt_tab")
 nltk.download("stopwords")
 
 # Load model, vectorizer and dataset
